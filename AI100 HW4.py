@@ -42,5 +42,10 @@ def main():
         print("\n" + "-" * 40)
         time.sleep(1)  # Small delay between queries
 
+        with open("output_results.txt", "a", encoding="utf-8") as f:
+            f.write(f"Prompt: {user_input}\n")
+            f.write(f"Response: {response}\n")
+            f.write("-" * 40 + "\n")
+
 if __name__ == "__main__":
     main()

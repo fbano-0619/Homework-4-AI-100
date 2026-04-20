@@ -24,6 +24,16 @@ python -m pip install ollama
 ```
 ### Run the Script
 ```bash
-python hw4_llm.py
-Outputs to console and saves to output_results.txt
+python AI100 HW4.py
 ```
+Outputs to console and saves to output_results.txt
+
+## Test Inputs
+
+The script tests three different types of LLM capabilities:
+
+| # | Type | Input |
+|---|------|-------|
+| 1 | **Factual** | "What is the capital of Bhutan?" |
+| 2 | **Creative** | "Write a haiku about debugging code." |
+| 3 | **Reasoning** | "If a train leaves Station A at 60 mph and another train leaves Station B 30 minutes later at 75 mph, when do they meet? Stations are 150 miles apart." |

@@ -1,0 +1,30 @@
+Prompt: What is the capital of Bhutan?
+Response: The capital of Bhutan is Thimphu.
+----------------------------------------
+Prompt: Write a haiku about debugging code.
+Response: Sticky codes remain
+ Debuggers' gentle whispers
+ Solutions slowly
+----------------------------------------
+Prompt: If a train leaves Station A at 60 mph and another train leaves Station B 
+    30 minutes later at 75 mph, when do they meet? Stations are 150 miles apart.
+Response: To find the time it takes for the two trains to meet, we need to calculate their combined speed and the distance they cover in that time.
+
+The first train is leaving Station A at 60 mph, so let's call the time it takes for them to meet "t" hours after Station A leaves. The second train leaves 30 minutes later, which is 0.5 hours, and leaves at 75 mph.
+
+Their combined speed is 60 + 75 = 135 mph.
+
+The distance between Station A and Station B is 150 miles. 
+
+We can use the formula: Time = Distance / Speed to calculate the time it takes for them to meet:
+
+Time = 150 miles / 135 mph
+Time ≈ 1.09 hours
+
+Since the second train leaves after 0.5 hours, we need to subtract that from the total time to get the correct meeting time:
+
+Meeting time ≈ 1.09 - 0.5
+Meeting time ≈ 0.59 hours or approximately 36 minutes.
+
+So, the two trains will meet at around 36 minutes (or 0.6 hours) after Station A leaves.
+----------------------------------------
